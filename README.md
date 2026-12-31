@@ -35,6 +35,7 @@ You might want to try The Falcon Relaxing-Eyes themes.<br/>
 - 🌸 Islands Relax Light Pink
 - 🐣 Islands Relax Light Yellow
 - 🐂 Islands Relax Light Buff
+- ☂️ Islands Relax Light Purple
 
 **Islands Dark themes (for low-light environments):**
 
@@ -139,6 +140,10 @@ Using **Zed?** You can also experience the same theme there.
 <details open>
     <summary>🐂 Buff</summary>
     <img src="./assets/islands/light-buff.png" alt="Falcon Light Buff"/>
+</details>
+<details open>
+    <summary>☂️ Purple</summary>
+    <img src="./assets/islands/light-purple.png" alt="Falcon Light Purple"/>
 </details>
 
 ## Islands Dark themes Screenshot

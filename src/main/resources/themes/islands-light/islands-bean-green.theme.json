@@ -37,7 +37,6 @@
     "Islands": 1,
     "Island.borderColor": "menuBackground",
     "*": {
-      "arc": 7,
       "background": "menuBackground",
       "selectionForeground": "primaryForeground",
       "selectionInactiveForeground": "primaryForeground",

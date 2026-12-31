@@ -25,6 +25,7 @@
         <themeProvider id="falcon-relax-islands-light-buff" path="/themes/islands-light/islands-buff.theme.json" targetUi="islands"/>
         <themeProvider id="falcon-relax-islands-light-pink" path="/themes/islands-light/islands-pink.theme.json" targetUi="islands"/>
         <themeProvider id="falcon-relax-islands-light-yellow" path="/themes/islands-light/islands-yellow.theme.json" targetUi="islands"/>
+        <themeProvider id="falcon-relax-islands-light-purple" path="/themes/islands-light/islands-purple.theme.json" targetUi="islands"/>
 
         <!-- Islands Dark Theme -->
         <themeProvider id="falcon-relax-islands-dark" path="/themes/islands-dark/islands-dark.theme.json" targetUi="islands"/>

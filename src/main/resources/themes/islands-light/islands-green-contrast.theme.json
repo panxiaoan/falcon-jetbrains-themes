@@ -35,7 +35,6 @@
     "Islands": 1,
     "Island.borderColor": "menuBackground",
     "*": {
-      "arc": 7,
       "background": "menuBackground",
       "selectionForeground": "primaryForeground",
       "selectionInactiveForeground": "primaryForeground",
@@ -106,8 +105,8 @@
       "iconColor": "#727684"
     },
     "MemoryIndicator": {
-      "allocatedBackground": "hoverBackground",
-      "usedBackground": "#70A6AE"
+      "allocatedBackground": "#70A6AE",
+      "usedBackground": "hoverBackground"
     },
     "Borders": {
       "color": "borderColor",
