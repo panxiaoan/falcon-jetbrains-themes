@@ -15,7 +15,7 @@
     "headerBackground": "#FFFBE8",
     "inputBackground": "#FFFBE8",
     "selectionBackground": "#ccc8b6",
-    "selectionInactiveBackground": "#ccc8b6",
+    "selectionInactiveBackground": "#efebd8",
     "tabColor": "#efebd8",
     "lineColor": "#BE9B00",
     "iconBackground": "#ddb900",
@@ -364,7 +364,7 @@
     "Tree": {
       "modifiedItemForeground": "accentColor",
       "selectionBackground": "selectionBackground",
-      "selectionInactiveBackground": "hoverBackground",
+      "selectionInactiveBackground": "selectionInactiveBackground",
       "hash": "borderColor",
       "hoverBackground": "hoverBackground",
       "border.compact": "2,8,2,8"

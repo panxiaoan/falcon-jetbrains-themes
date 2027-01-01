@@ -15,7 +15,7 @@
     "headerBackground": "#F3EEF9",
     "inputBackground": "#E6DEF0",
     "selectionBackground": "#DDD3EC",
-    "selectionInactiveBackground": "#DDD3EC",
+    "selectionInactiveBackground": "#E6DEF0",
     "tabColor": "#DDD3EC",
     "lineColor": "#A681D3",
     "iconBackground": "#7F3AEB",

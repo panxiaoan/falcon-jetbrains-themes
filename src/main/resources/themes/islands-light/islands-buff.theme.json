@@ -14,7 +14,7 @@
     "sidePanelBackground": "#F7F7F2",
     "headerBackground": "#F7F7F2",
     "inputBackground": "#F7F7F2",
-    "selectionBackground": "#DFE1E5",
+    "selectionBackground": "#DAD9CD",
     "selectionInactiveBackground": "#DFE1E5",
     "tabColor": "#e3e3de",
     "lineColor": "#BE9B00",
@@ -363,7 +363,7 @@
     "Tree": {
       "modifiedItemForeground": "accentColor",
       "selectionBackground": "selectionBackground",
-      "selectionInactiveBackground": "hoverBackground",
+      "selectionInactiveBackground": "selectionInactiveBackground",
       "hash": "borderColor",
       "hoverBackground": "hoverBackground",
       "border.compact": "2,8,2,8"

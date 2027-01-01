@@ -5,7 +5,7 @@
   "author": "Panxiaoan",
   "editorScheme": "/themes/light/green-contrast.xml",
   "colors": {
-    "mainBackground": "#E4F3F6",
+    "mainBackground": "#D0EBEA",
     "borderTransparent": "#00000000",
     "borderColor": "#c1dcdc",
     "separatorColor": "#c1dcdc",
@@ -14,7 +14,7 @@
     "sidePanelBackground": "#D0EBEA",
     "headerBackground": "#D0EBEA",
     "inputBackground": "#D0EBEA",
-    "selectionBackground": "#A3CED0",
+    "selectionBackground": "#A1D6D7",
     "selectionInactiveBackground": "#A3CED0",
     "tabColor": "#E4F3F6",
     "lineColor": "#A1D6D7",
